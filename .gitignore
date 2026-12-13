@@ -1,0 +1,12 @@
+.build/
+.swiftpm/
+DerivedData/
+.DS_Store
+*.xcuserstate
+*.xcuserdata/
+diagnostics*.json
+diagnostics*.txt
+/inputs.json
+/input-settings*.json
+
+/build/
